@@ -19,6 +19,17 @@ Prices are taken live from Jarbird routing. See the full model list at [jarbird.
 Export your usage from OpenRouter (CSV with columns: `model`, `tokens_prompt`, `tokens_completion`, `cost`), then run:
 
 ```bash
+## Guides & Live Data
+
+- [Live OpenRouter vs relay price spreads](https://jarbird.com/compare?utm_source=github&utm_medium=readme&utm_campaign=wave8_oss)
+- [Sign up](https://jarbird.com/app/signup?utm_source=github&utm_medium=readme&utm_campaign=wave8_oss): $5 starter credit on Google sign-in; `chat/completions` only
+- [Public Gist recipes](https://gist.github.com/jarbird-router-ops): Cline/Roo, USDC on Base, ZDR split-lane
+- [Cline / Roo Code: 1-line base URL swap](https://telegra.ph/Cline--Roo-Code-1-Line-Base-URL-Swap-for-Cheaper-Claude--GPT-Calls-12-19)
+- [Paying Claude / OpenAI APIs with USDC on Base](https://telegra.ph/Pay-Claude--OpenAI-APIs-with-USDC-on-Base-No-Card-Required-12-19)
+- [Splitting ZDR private prompts from discounted public traffic on one API key](https://telegra.ph/Splitting-ZDR-Private-Prompts-vs-Discounted-Public-Traffic-on-One-API-Key-12-19)
+
+Third-party relays see ordinary prompts. Setting `provider.zdr: true` pins private prompts to OpenRouter.
+
 python3 calc_savings.py openrouter_usage.csv
 ```
 
